@@ -21,25 +21,25 @@ explains how to use and program each machine.
 
 | | |
 |---|---|
-| [6502-ACE](https://github.com/acwright/6502-ACE) | **A**ll-in-one **C**omputer **E**xperience — the whole family on a single board: 65C02, VGA video, SID audio, storage, serial, GPIO and a real-time clock |
-| [6502-KIM](https://github.com/acwright/6502-KIM) | **K**eypad **I**nput **M**onitor — a 65C02, a 24-key pad, a 16×2 LCD and eight LEDs. Boots into a hex monitor |
-| [6502-DEV](https://github.com/acwright/6502-DEV) | **D**evelopment **E**nvironment **V**ehicle — a Teensy 4.1 stands in for the CPU, with run/stop, single-step and a clock you can slow to a crawl |
-| [6502-COB](https://github.com/acwright/6502-COB) | **C**omputer **o**n a **B**ackplane — the modular desktop: card slots, up to 544KB of RAM, and a card for every peripheral |
-| [6502-VCS](https://github.com/acwright/6502-VCS) | **V**ideo **C**omputer **S**ystem — the console of the family: ROM cartridges, VGA out, SID sound and 2600-compatible joysticks |
+| [6502-ACE](https://github.com/AC6502/AC6502-ACE) | **A**ll-in-one **C**omputer **E**xperience — the whole family on a single board: 65C02, VGA video, SID audio, storage, serial, GPIO and a real-time clock |
+| [6502-KIM](https://github.com/AC6502/AC6502-KIM) | **K**eypad **I**nput **M**onitor — a 65C02, a 24-key pad, a 16×2 LCD and eight LEDs. Boots into a hex monitor |
+| [6502-DEV](https://github.com/AC6502/AC6502-DEV) | **D**evelopment **E**nvironment **V**ehicle — a Teensy 4.1 stands in for the CPU, with run/stop, single-step and a clock you can slow to a crawl |
+| [6502-COB](https://github.com/AC6502/AC6502-COB) | **C**omputer **o**n a **B**ackplane — the modular desktop: card slots, up to 544KB of RAM, and a card for every peripheral |
+| [6502-VCS](https://github.com/AC6502/AC6502-VCS) | **V**ideo **C**omputer **S**ystem — the console of the family: ROM cartridges, VGA out, SID sound and 2600-compatible joysticks |
 
 ### AC6502 Firmware, Emulators & Tools
 
 | | |
 |---|---|
 | [6502-DOCS](https://github.com/acwright/6502-DOCS) | The user's and programmer's guide for the AC6502 family |
-| [6502-BIOS](https://github.com/acwright/6502-BIOS) | The 32KB ROM every machine boots: the Kernal, the Monitor and BASIC. It probes the I/O slots, so missing cards are simply skipped |
+| [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The 32KB ROM every machine boots: the Kernal, the Monitor and BASIC. It probes the I/O slots, so missing cards are simply skipped |
 | [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) | The family, emulated — cycle-accurate 65C02, TMS9918 video, SID audio. Browser or desktop |
 | [6502-KIMULATOR](https://github.com/acwright/6502-KIMULATOR) | The KIM in particular — pad, LCD and the eight LEDs on the bus. Browser or desktop |
-| [6502-PICOCALC](https://github.com/acwright/6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
-| [6502-ASM](https://github.com/acwright/6502-ASM) | Assembly programs for the family, each with a Makefile |
-| [6502-PRG](https://github.com/acwright/6502-PRG) / [6502-CRT](https://github.com/acwright/6502-CRT) | Templates to start from — a program that loads into RAM, or a cartridge that overlays ROM |
+| [6502-PICOCALC](https://github.com/AC6502/AC6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
+| [6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly programs for the family, each with a Makefile |
+| [6502-PRG](https://github.com/AC6502/AC6502-PRG) / [6502-CRT](https://github.com/AC6502/AC6502-CRT) | Templates to start from — a program that loads into RAM, or a cartridge that overlays ROM |
 | [bin2woz](https://github.com/acwright/bin2woz) | Binary → WozMon deposits, to paste into a machine over a serial terminal |
-| [cffs](https://github.com/acwright/cffs) | Build and edit CompactFlash images from the command line — up to 256 disk banks |
+| [cffs](https://github.com/AC6502/AC6502-CFFS) | Build and edit CompactFlash images from the command line — up to 256 disk banks |
 | [VT-AC](https://github.com/acwright/VT-AC) | A VT terminal that could have existed but didn't — VT-100 compatible, with 256 colours and a graphics mode. Desktop, web and CLI |
 | [TMS9918-EDITOR](https://github.com/acwright/TMS9918-EDITOR) | Character and screen editor for the TMS9918 VDP |
 
