@@ -13,8 +13,8 @@ other projects.
 The AC6502 family is five computers built around the 65C02. Every machine is
 open source, including the schematics, Gerbers, bills of materials and firmware, so you
 have everything you need to build your own. If you would rather not build one, the
-[emulator](https://acwright.github.io/6502-EMULATOR/) runs the whole family in your
-browser. The [user's and programmer's guide](https://acwright.github.io/6502-DOCS/)
+[emulator](https://emulator.ac6502.org/) runs the whole family in your
+browser. The [user's and programmer's guide](https://docs.ac6502.org/)
 explains how to use and program each machine.
 
 ### The AC6502 Machines
@@ -31,10 +31,10 @@ explains how to use and program each machine.
 
 | | |
 |---|---|
-| [6502-DOCS](https://github.com/acwright/6502-DOCS) | The user's and programmer's guide for the AC6502 family |
+| [AC6502-DOCS](https://github.com/AC6502/AC6502-DOCS) | The user's and programmer's guide for the AC6502 family |
 | [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The 32KB ROM every machine boots: the Kernal, the Monitor and BASIC. It probes the I/O slots, so missing cards are simply skipped |
-| [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) | The family, emulated — cycle-accurate 65C02, TMS9918 video, SID audio. Browser or desktop |
-| [6502-KIMULATOR](https://github.com/acwright/6502-KIMULATOR) | The KIM in particular — pad, LCD and the eight LEDs on the bus. Browser or desktop |
+| [AC6502-EMULATOR](https://github.com/AC6502/AC6502-EMULATOR) | The family, emulated — cycle-accurate 65C02, TMS9918 video, SID audio. Browser or desktop |
+| [AC6502-KIMULATOR](https://github.com/AC6502/AC6502-KIMULATOR) | The KIM in particular — pad, LCD and the eight LEDs on the bus. Browser or desktop |
 | [6502-PICOCALC](https://github.com/AC6502/AC6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
 | [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly programs for the family, each with a Makefile |
 | [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) / [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Templates to start from — a program that loads into RAM, or a cartridge that overlays ROM |
