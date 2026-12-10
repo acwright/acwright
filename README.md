@@ -35,7 +35,7 @@ explains how to use and program each machine.
 | [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The 32KB ROM every machine boots: the Kernal, the Monitor and BASIC. It probes the I/O slots, so missing cards are simply skipped |
 | [AC6502-EMULATOR](https://github.com/AC6502/AC6502-EMULATOR) | The family, emulated — cycle-accurate 65C02, TMS9918 video, SID audio. Browser or desktop |
 | [AC6502-KIMULATOR](https://github.com/AC6502/AC6502-KIMULATOR) | The KIM in particular — pad, LCD and the eight LEDs on the bus. Browser or desktop |
-| [6502-PICOCALC](https://github.com/AC6502/AC6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
+| [AC6502-PICOCALC](https://github.com/AC6502/AC6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
 | [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly programs for the family, each with a Makefile |
 | [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) / [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Templates to start from — a program that loads into RAM, or a cartridge that overlays ROM |
 | [AC6502-CFFS](https://github.com/AC6502/AC6502-CFFS) | Build and edit CompactFlash images from the command line — up to 256 disk banks |
