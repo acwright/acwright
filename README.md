@@ -38,10 +38,7 @@ explains how to use and program each machine.
 | [6502-PICOCALC](https://github.com/AC6502/AC6502-PICOCALC) | The whole machine as one `.uf2` for the ClockworkPi PicoCalc — a handheld AC6502 |
 | [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly programs for the family, each with a Makefile |
 | [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) / [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Templates to start from — a program that loads into RAM, or a cartridge that overlays ROM |
-| [bin2woz](https://github.com/acwright/bin2woz) | Binary → WozMon deposits, to paste into a machine over a serial terminal |
-| [cffs](https://github.com/AC6502/AC6502-CFFS) | Build and edit CompactFlash images from the command line — up to 256 disk banks |
-| [VT-AC](https://github.com/acwright/VT-AC) | A VT terminal that could have existed but didn't — VT-100 compatible, with 256 colours and a graphics mode. Desktop, web and CLI |
-| [TMS9918-EDITOR](https://github.com/acwright/TMS9918-EDITOR) | Character and screen editor for the TMS9918 VDP |
+| [AC6502-CFFS](https://github.com/AC6502/AC6502-CFFS) | Build and edit CompactFlash images from the command line — up to 256 disk banks |
 
 ## Retro Computing
 
@@ -52,8 +49,11 @@ explains how to use and program each machine.
 | [KEY2USB](https://github.com/acwright/KEY2USB) | A Commodore 64 / C128 expansion port cartridge to USB HID keyboard |
 | [VIC-20](https://github.com/acwright/VIC-20) / [APPLE-I](https://github.com/acwright/APPLE-I) | Assembly language programs for the VIC-20 and the Apple I |
 | [VIC-EDITOR](https://github.com/acwright/VIC-EDITOR) | Character and screen editor for the VIC-20 |
+| [TMS9918-EDITOR](https://github.com/acwright/TMS9918-EDITOR) | Character and screen editor for the TMS9918 VDP |
 | [Chip8Kit](https://github.com/acwright/Chip8Kit) | A Swift package for interpreting CHIP-8 ROMs |
 | [PICO-8](https://github.com/acwright/PICO-8) | My PICO-8 games and demos |
+| [VT-AC](https://github.com/acwright/VT-AC) | A VT terminal that could have existed but didn't — VT-100 compatible, with 256 colours and a graphics mode. Desktop, web and CLI |
+| [bin2woz](https://github.com/acwright/bin2woz) | Binary → WozMon deposits, to paste into a machine over a serial terminal |
 
 ## Swift & SwiftUI
 
